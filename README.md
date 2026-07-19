@@ -8,7 +8,7 @@ Run `installer\BulkImageDownloader-Setup.exe`. The installer uses `meme.ico` for
 
 ## Run it
 
-Double-click `Launch-BulkImageDownloader.cmd`, or run `./BulkImageDownloader.ps1` in PowerShell.
+After installation, open **Bulk Image Downloader** from the Start menu or its desktop shortcut. For a portable build, run `app\BulkImageDownloader.exe` directly.
 
 ## Use it
 

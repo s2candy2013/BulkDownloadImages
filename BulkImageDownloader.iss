@@ -13,7 +13,7 @@ DisableProgramGroupPage=yes
 OutputDir=installer
 OutputBaseFilename=BulkImageDownloader-Setup
 SetupIconFile=meme.ico
-UninstallDisplayIcon={app}\meme.ico
+UninstallDisplayIcon={app}\BulkImageDownloader.exe
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
@@ -23,14 +23,12 @@ PrivilegesRequired=lowest
 Name: "desktopicon"; Description: "Create a &desktop shortcut"; GroupDescription: "Additional shortcuts:"; Flags: unchecked
 
 [Files]
-Source: "BulkImageDownloader.ps1"; DestDir: "{app}"; Flags: ignoreversion
-Source: "Launch-BulkImageDownloader.cmd"; DestDir: "{app}"; Flags: ignoreversion
+Source: "app\BulkImageDownloader.exe"; DestDir: "{app}"; Flags: ignoreversion
 Source: "README.md"; DestDir: "{app}"; Flags: ignoreversion
-Source: "meme.ico"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
-Name: "{autoprograms}\{#AppName}"; Filename: "{app}\Launch-BulkImageDownloader.cmd"; WorkingDir: "{app}"; IconFilename: "{app}\meme.ico"
-Name: "{autodesktop}\{#AppName}"; Filename: "{app}\Launch-BulkImageDownloader.cmd"; WorkingDir: "{app}"; IconFilename: "{app}\meme.ico"; Tasks: desktopicon
+Name: "{autoprograms}\{#AppName}"; Filename: "{app}\BulkImageDownloader.exe"; WorkingDir: "{app}"
+Name: "{autodesktop}\{#AppName}"; Filename: "{app}\BulkImageDownloader.exe"; WorkingDir: "{app}"; Tasks: desktopicon
 
 [Run]
-Filename: "{app}\Launch-BulkImageDownloader.cmd"; Description: "Launch {#AppName}"; WorkingDir: "{app}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\BulkImageDownloader.exe"; Description: "Launch {#AppName}"; WorkingDir: "{app}"; Flags: nowait postinstall skipifsilent
